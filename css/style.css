@@ -865,7 +865,7 @@ font-size: 20px;
     margin-bottom: 20px;
 }
 
-.detalje-tekst h4 {
+.detalje-tekst .detalje-kategori {
     color: var(--secondary-conlor);
     font-family: var(--font-family-body);
     font-size: var(--font-size-small);
