@@ -913,6 +913,7 @@ font-size: 20px;
     color: var(--white);
     font-family: var(--font-family-body);
     font-size: 20px;
+    margin-top: 24px;
 }
 
 .faq-punkt button {
@@ -1004,6 +1005,12 @@ font-size: 20px;
     border-radius: 30px;
     padding: 12px 24px; 
     border: none; 
+}
+
+.koebsfase-underline {
+    color: var(--white);
+    display: block;
+    margin-top: 12px;
 }
 
 
