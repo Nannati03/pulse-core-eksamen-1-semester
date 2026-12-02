@@ -887,9 +887,64 @@ font-size: 20px;
     padding-right: 10px;
 }
 
+/* <!-- ================= FAQ ================= --> */
 
+.faq{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 100px; 
+    margin-top: 80px;
+}
 
+.faq-indhold h2{
+    color: var(--secondary-conlor);
+    font-family: var(--font-family-body);
+    font-size: 18px;
+}
 
+.faq-indhold h3{
+    color: var(--white);
+    font-family: var(--font-family);
+    font-size: 38px; 
+}
+
+.faq-indhold p {
+    color: var(--white);
+    font-family: var(--font-family-body);
+    font-size: 20px;
+}
+
+.faq-punkt button {
+    background-color: var(--dark-gray);
+    color: var(--white); 
+    width: 100%;
+    border-radius: 10px;
+    padding: 12px 24px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.faq-punkt button::after {
+    content: "+";
+    color: var(--secondary-conlor);
+    font-size: 32px;
+}
+
+.faq-punkt p{
+    color: var(--white);
+}
+
+.faq-pop-ned-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 500px;
+    margin-bottom: 80px;
+}
 
 
 /* <!-- ================= Trustpilot ================= --> */
