@@ -85,3 +85,11 @@ anmeldelser.forEach((anmeldelse) => {
     anmeldelseRaekke.appendChild(kort)
 })
 
+
+////////// ================= FAQ =================//////////////////
+
+const faqKnap = document.querySelector(".faq-punkt button");
+
+faqKnap.addEventListener("click", function() {
+    console.log("Du klikkede på FAG-Knappen");
+});
