@@ -88,8 +88,9 @@ anmeldelser.forEach((anmeldelse) => {
 
 ////////// ================= FAQ =================//////////////////
 
-const faqKnap = document.querySelector(".faq-punkt button");
-
-faqKnap.addEventListener("click", function() {
-    console.log("Du klikkede på FAG-Knappen");
+const faqKnapper = document.querySelectorAll(".faq-punkt button");
+faqKnapper.forEach(function(faqKnap){
+    const faqSvar = faqKnap.nextElementSibling; 
+    faqKnap.addEventListener("click", function() {
+    faqSvar.hidden = !faqSvar.hidden;});
 });
